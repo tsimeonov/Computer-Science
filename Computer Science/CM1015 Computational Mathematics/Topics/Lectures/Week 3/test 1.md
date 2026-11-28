@@ -163,11 +163,26 @@ The sum is $1+2+4+8=15$
 
 Solution:
 
+In a Fibonacci sequence, each subsequent term is the sum of the two preceding terms:
+
+$u_n=u_{n-1}+u_{n-2}$
+
+1. $u_1=0$
+2. $u_2=1$
+3. $u_3=0+1=1$
+4. $u_4=1+1=2$
+5. $u_5=1+2=3$
+6. $u_6=2+3=5$
+
 ---
 
 16. For the sequence defined by $u_n=n^2-n+1$, find $u_5$
 
 Solution:
+
+$u_5=5^2-5+1$
+
+$u_5=25-5+1=20+1=21$
 
 ---
 
@@ -175,16 +190,31 @@ Solution:
 
 Solution:
 
+$u_4=2^4+3=16+3=19$
+
 ---
 
 18. Find the limit of the sequence $u_n=\frac{1}{2^n}$ as n approaches infinity
 
 Solution:
 
+$\lim_{n \to \infty} \frac{1}{2^n} = 0$
+
 ---
 
 19. Given a sequence where $u_{n+1}=3u_n+2$ and $u_1=1$ find $u_3$
 
 Solution:
+
+Find $u_2$ (let n = 1)
+
+$u_2=3u_1+2$
+$u_2=3(1)+2=3+2=5$
+
+Find $u_3$ (let n = 2)
+
+$u_3=3u_2+2$
+
+$u_3=3(5)+2=15+2=17$
 
 ---
