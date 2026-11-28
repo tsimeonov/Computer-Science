@@ -121,7 +121,8 @@ A sequence where each term is the sum of the two preceding terms.
 
 Solution:
 
-- 10nth term: $5 + 9\times3=32$
+- 10nth term: $5 + 9\times3=A sequence where each term is the sum of the two preceding terms.32$
+  ß
 
 ---
 
