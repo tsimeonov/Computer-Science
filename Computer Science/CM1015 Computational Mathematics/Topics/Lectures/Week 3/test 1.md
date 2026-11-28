@@ -5,17 +5,17 @@
 - A sequence where each term is a product of the previous term
 - A sequence where each term is the sum of all previous terms
 - A sequence where each term is divided by a constant
-- A sequence where each term is obtained by adding constant to the previous term
-
----
+- A sequence where each term is obtained by adding constant to the previous term // answered
 
 Solution:
+
+---
 
 2. Which term represents the common difference in an arithmetic sequence
 
 - a
 - r
-- d
+- d // answered
 - n
 
 Solution:
@@ -26,7 +26,7 @@ Solution:
 
 - r
 - a
-- d
+- d // answered
 - n
 
 Solution:
@@ -36,7 +36,7 @@ Solution:
 4. How is the nth term of an arithmetic sequence represented
 
 - $a\div(n-1)$
-- $a+nd$
+- $a+nd$ // answered
 - $a+(n-1)d$
 - $a\times r^{n-1}$
 
@@ -46,7 +46,7 @@ Solution:
 
 5. What is a geometric sequence?
 
-- A sequence where each term is multiplied by a constant
+- A sequence where each term is multiplied by a constant // answered
 - A sequence where each term is divided by a constant
 - A sequence where each term is dividded by a constant
 - A sequence where each term is subtracted by a constant
@@ -59,7 +59,7 @@ Solution:
 
 - The product of terms
 - The difference between terms
-- The ratio between consecutive terms
+- The ratio between consecutive terms // answered
 - The sum of terms
 
 Solution:
@@ -69,7 +69,7 @@ Solution:
 7. How is the nth of a geometric sequence represented?
 
 - $a+(n-1)d$
-- $a\times r^{n-1}$
+- $a\times r^{n-1}$ // answered
 - $a\times(n-1)$
 - $a\div r^{(n-1)}$
 
@@ -82,7 +82,7 @@ Solution:
 - It oscilates between values
 - It converges to a number
 - It remains constatnt
-- It diverges to infinity
+- It diverges to infinity // answered
 
 Solution:
 
@@ -92,7 +92,7 @@ Solution:
 
 - A sequence where each term is the product of the preceding items
 - A sequence where eac term is the quotient of the two preceding terms
-- A sequence where each term is the sum of the two preceding terms.
+- A sequence where each term is the sum of the two preceding terms. // answered
 - A sequence where eahc term is the difference of the two preceding items
 
 Solution:
@@ -103,11 +103,15 @@ Solution:
 
 Solution:
 
+- 10nth term: $5 + 9\times3=32$
+
 ---
 
 11. Determine the 5th term of a geometric sequence where the first term a is 2 and the common ration r is 3
 
 Solution:
+
+- 5th term: $2\times (3)^4=2\times81=162$
 
 ---
 
@@ -115,17 +119,43 @@ Solution:
 
 Solution:
 
+- 4th term:
+
+$a_4=a+3d=$
+
+$20=a+3(5)=$
+
+$20=a+15=$
+
+$a=20-5=5$
+
 ---
 
 13. Calculate the sum of the first 6 terms of an arithmetic sequence with a = 2 and d = 4
 
 Solution:
 
+- 1st term: $2$
+- 2nd term: $2+4=6$
+- 3rd term: $2+2(4)=2+8=10$
+- 4rd term: $2+3(4)=2+12=14$
+- 5th term: $2+4(4)=18$
+- 6th term: $2+5(4)=22$
+
+The sum is $2+6+10+14+18+22=72$
+
 ---
 
 14. Find the sum of the first terms of a geometric sequence where a is 1 and r = 2
 
 Solution:
+
+- 1st term: $1$
+- 2nd term: $1\times2=2$
+- 3rd term: $1\times2^2=4$
+- 4rd term: $1\times2^3=8$
+
+The sum is $1+2+4+8=15$
 
 ---
 
