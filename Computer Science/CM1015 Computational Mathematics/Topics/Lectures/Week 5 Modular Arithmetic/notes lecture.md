@@ -56,6 +56,8 @@ Because the final answer must be a positive remainder between $0$ and $k - 1$, y
 
 _(Quick shortcut: You can also just keep adding the modulus $k$ to a negative number until it lands inside $\{0, \dots, k-1\}$, e.g., $-17 + 12 = -5$, then $-5 + 12 = \mathbf{7}$.)_
 
+---
+
 #### Introduction to modular arithmetic
 
 **Modular arithmetic** is a system of arithmetic for integers where numbers **wrap around** once they reach a certain fixed value, called the **modulus** ($k$).
@@ -114,3 +116,86 @@ In modular arithmetic, you can either **compute first and reduce at the end**, o
 - **Inverses (for solving equations):**
 - **Additive Inverse:** The number you add to $a$ to get $0 \pmod k$ (e.g., in $\bmod 12$, the additive inverse of $5$ is **$7$** because $5 + 7 = 12 \equiv 0$).
 - **Multiplicative Inverse:** The number you multiply $a$ by to get $1 \pmod k$ (e.g., in $\bmod 5$, the multiplicative inverse of $3$ is **$2$** because $3 \times 2 = 6 \equiv 1$).
+
+---
+
+#### Operations with corgruent numbers
+
+In modular arithmetic, **congruent numbers** behave just like equal numbers when you add, subtract, or multiply them.
+
+Suppose we are working in **$\bmod k$**, and we know two pairs of numbers are congruent:
+
+$$a \equiv b \pmod k \quad \text{and} \quad c \equiv d \pmod k$$
+
+This means you can **substitute** $b$ for $a$ and $d$ for $c$ at any point in addition, subtraction, or multiplication without changing the final remainder.
+
+##### 1. Addition with Congruent Numbers
+
+If $a \equiv b \pmod k$ and $c \equiv d \pmod k$, then:
+
+$$a + c \equiv b + d \pmod k$$
+
+- **Why it works:** Since $a$ and $b$ have the same remainder when divided by $k$, and $c$ and $d$ have the same remainder, adding them together produces the exact same combined remainder.
+- **Example ($\bmod 12$):**
+- We know $25 \equiv 1 \pmod{12}$ and $38 \equiv 2 \pmod{12}$.
+- Instead of adding $25 + 38 = 63$ and dividing by $12$, swap in their smaller congruent equivalents:
+
+$$25 + 38 \equiv 1 + 2 = 3 \pmod{12}$$
+
+_(Check: $63 = 5 \times 12 + \mathbf{3}$, so both give $3$.)_
+
+##### 2. Subtraction with Congruent Numbers
+
+If $a \equiv b \pmod k$ and $c \equiv d \pmod k$, then:
+
+$$a - c \equiv b - d \pmod k$$
+
+- **Example ($\bmod 7$):**
+- We know $16 \equiv 2 \pmod 7$ and $26 \equiv 5 \pmod 7$.
+- Replace them with their simpler equivalents:
+
+$$16 - 26 \equiv 2 - 5 = -3 \pmod 7$$
+
+- Wrap $-3$ back into the positive set $\{0, 1, \dots, 6\}$ by adding $7$:
+
+$$-3 + 7 = 4 \pmod 7$$
+
+_(Check: $16 - 26 = -10$, and $-10 = (-2 \times 7) + \mathbf{4}$.)_
+
+##### 3. Multiplication with Congruent Numbers
+
+If $a \equiv b \pmod k$ and $c \equiv d \pmod k$, then:
+
+$$a \times c \equiv b \times d \pmod k$$
+
+- **Why it's useful:** It lets you shrink huge numbers _before_ multiplying, keeping calculations small.
+- **Example ($\bmod 5$):**
+- Calculate $44 \times 73 \pmod 5$.
+- First reduce each number: $44 \equiv 4 \pmod 5$ and $73 \equiv 3 \pmod 5$.
+- Multiply the congruent numbers instead:
+
+$$44 \times 73 \equiv 4 \times 3 = 12 \equiv 2 \pmod 5$$
+
+_(Check: $44 \times 73 = 3212$, which ends in $2$, leaving a remainder of $\mathbf{2}$ when divided by $5$.)_
+
+##### 4. Powers (Repeated Multiplication)
+
+Because powers are just repeated multiplication, if $a \equiv b \pmod k$, then for any positive integer $n$:
+
+$$a^n \equiv b^n \pmod k$$
+
+- **Example ($\bmod 12$):**
+- Find $13^{100} \pmod{12}$.
+- Since $13 \equiv 1 \pmod{12}$, replace $13$ with $1$:
+
+$$13^{100} \equiv 1^{100} = 1 \pmod{12}$$
+
+##### 5. Watch Out: Division Is Different!
+
+Unlike $+$, $-$, and $\times$, **you cannot blindly divide both sides of a congruence**.
+
+- **Counterexample ($\bmod 6$):**
+- $4 \equiv 10 \pmod 6$ is true (both leave remainder $4$).
+- If you divide both sides by $2$, you get $2 \equiv 5 \pmod 6$, which is **false**!
+
+- Division only works cleanly when the number you divide by shares no common factors with the modulus $k$ (or by multiplying by a **multiplicative inverse** instead).
