@@ -65,3 +65,14 @@ Solution:
 Solution:
 
 ---
+
+##### 7. In modular arithmetic, two numbers a and b are equivalent mod k if:
+
+- $a\div b$ is a multiple of k
+- $a-b$ is a multiple of k
+- $a \times b$ is a multiple of k
+- $a + b$ is a multiple of k
+
+Solution:
+
+---
