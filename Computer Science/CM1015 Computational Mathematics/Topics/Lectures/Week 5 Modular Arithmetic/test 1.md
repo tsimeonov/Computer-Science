@@ -98,3 +98,50 @@ Solution:
 Solution:
 
 ---
+
+##### 10. Which of the following statements is true for the modular arithmetic?
+
+- Modular arithemetic only works with positive numbers
+- Modular arithemetic is used only in cryptography
+- Modular arithemetic is the same as reqular arithmetic
+- In modular arithemetic, numbers wrap around after reaching the base value
+
+Solution:
+
+---
+
+##### 11. Find the equivalent of 23 mod 12
+
+Solution:
+
+---
+
+##### 12. Calculate the equivalent of -17 mod 12.
+
+Solution:
+
+---
+
+##### 13. What is the equivalent of 58 mod 12?
+
+Solution:
+
+---
+
+##### 14. Find the equivalent of 39 mod 12?
+
+Solution:
+
+---
+
+##### 15. Calculate the equivalent of -39 mod 12.
+
+Solution:
+
+---
+
+##### 16. What 25 is equivalent to mod 12
+
+Solution
+
+---
