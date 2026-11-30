@@ -87,3 +87,14 @@ Solution:
 Solution:
 
 ---
+
+##### 9. What is the remainder when 15 is divided by 2 in modular arithmetic?
+
+- 1
+- 3
+- 2
+- 0
+
+Solution:
+
+---
