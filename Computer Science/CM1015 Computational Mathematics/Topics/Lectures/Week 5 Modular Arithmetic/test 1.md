@@ -32,3 +32,14 @@ Solution:
 Solution:
 
 ---
+
+##### 4. Which of the following is true about modular arithmeticwith a base of 12?
+
+- It includes numbers from 0 to 12
+- It includes numbers from 0 to 11
+- It includes numbers from 1 to 11
+- It includes numbers from 1 to 12
+
+Solution:
+
+---
