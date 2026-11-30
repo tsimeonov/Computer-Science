@@ -76,3 +76,14 @@ Solution:
 Solution:
 
 ---
+
+##### 8. What is the equivalent of58 mod 12?
+
+- 4
+- 8
+- 6
+- 10
+
+Solution:
+
+---
