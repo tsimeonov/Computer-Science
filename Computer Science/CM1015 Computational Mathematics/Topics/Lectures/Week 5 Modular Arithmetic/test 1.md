@@ -54,3 +54,14 @@ Solution:
 Solution:
 
 ---
+
+##### 6. If 27 is equivalent to 3 in mod 12, what is 39 equivalent in mod 12?
+
+- 9
+- 27
+- 3
+- 15
+
+Solution:
+
+---
