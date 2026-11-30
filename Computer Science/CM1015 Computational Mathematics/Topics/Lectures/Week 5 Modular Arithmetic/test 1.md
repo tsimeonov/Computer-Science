@@ -43,3 +43,14 @@ Solution:
 Solution:
 
 ---
+
+##### 5. What is the equivalent of -17 mod 12?
+
+- -7
+- -5
+- 5
+- 7
+
+Solution:
+
+---
