@@ -21,3 +21,14 @@ Solution:
 Solution:
 
 ---
+
+##### 3. What is the equivalent of 34 mod 12?
+
+- 10
+- 22
+- 12
+- 2
+
+Solution:
+
+---
