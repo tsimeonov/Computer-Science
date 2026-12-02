@@ -15,5 +15,6 @@ is beyond the string, it should be ignored.
 */
 
 /*
-
+Arithmetic progression (AP)
+a sequence in which each term after the first found by adding a constant called the common difference d
 */
