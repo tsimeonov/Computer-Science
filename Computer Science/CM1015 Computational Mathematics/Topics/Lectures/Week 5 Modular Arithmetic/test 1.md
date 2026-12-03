@@ -89,7 +89,7 @@ $a-b$ is a multiple of k
 
 ---
 
-##### 8. What is the equivalent of58 mod 12?
+##### 8. What is the equivalent of 58 mod 12?
 
 - 4
 - 8
@@ -97,6 +97,8 @@ $a-b$ is a multiple of k
 - 10
 
 Solution:
+
+10
 
 ---
 
@@ -108,6 +110,8 @@ Solution:
 - 0
 
 Solution:
+
+1
 
 ---
 
@@ -125,6 +129,8 @@ Solution:
 ##### 11. Find the equivalent of 23 mod 12
 
 Solution:
+
+11
 
 ---
 
