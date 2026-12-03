@@ -11,16 +11,20 @@ Solution:
 
 ---
 
+A clock
+
 ##### 2. In modular arithmetic, what does the term "mod" refer to?
 
 - The sum of all numbers in the system
 - The average of all numbers in the system
 - The maximum value in the system
-- The base number if the system
+- The base number of the system
 
 Solution:
 
 ---
+
+The base number of the system
 
 ##### 3. What is the equivalent of 34 mod 12?
 
@@ -33,7 +37,9 @@ Solution:
 
 ---
 
-##### 4. Which of the following is true about modular arithmeticwith a base of 12?
+10
+
+##### 4. Which of the following is true about modular arithmeti with a base of 12?
 
 - It includes numbers from 0 to 12
 - It includes numbers from 0 to 11
@@ -44,6 +50,8 @@ Solution:
 
 ---
 
+It includes numbers from 0 to 11
+
 ##### 5. What is the equivalent of -17 mod 12?
 
 - -7
@@ -52,6 +60,8 @@ Solution:
 - 7
 
 Solution:
+
+7
 
 ---
 
@@ -74,6 +84,8 @@ Solution:
 - $a + b$ is a multiple of k
 
 Solution:
+
+$a-b$ is a multiple of k
 
 ---
 
