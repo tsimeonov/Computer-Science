@@ -9,12 +9,13 @@ console.log(capitalize('abcdef', [1, 2, 5, 100])); // 'aBCdeF'
 console.log(capitalize('codewars', [1, 3, 5, 50])); // 'cOdEwArs'
 
 /* 
-Given a string of lowercase letters and an array of integer indices, 
-capitalize all letters at the given indices. If an index 
-is beyond the string, it should be ignored.
-*/
+a is congruent to b modulo k
+a is congruent to b modulo k
+a is congruent to b modulo k 
 
-/*
-Arithmetic progression (AP)
-a sequence in which each term after the first found by adding a constant called the common difference d
+It mwans tht the integers a nad b are equivalent in modulo k system because they land on the exact same spot after wrapping atound k 
+
+It means that the integers a and b are equivalent in modulo k beacuse they land on the exact same spot
+after wrapping around k
+
 */
