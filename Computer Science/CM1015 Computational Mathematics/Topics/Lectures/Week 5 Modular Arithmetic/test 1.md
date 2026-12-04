@@ -143,6 +143,12 @@ The answer is 11
 
 Solution:
 
+$-17 \equiv 7$ (mod 12)
+
+1. Step down below -17: Find the nearest multiple of 12 strictly below -17, which is -24 (-2 x 12)
+
+2. Count up to -17: -24 + 7 = -17
+
 ---
 
 ##### 13. What is the equivalent of 58 mod 12?
