@@ -145,9 +145,17 @@ Solution:
 
 $-17 \equiv 7$ (mod 12)
 
-1. Step down below -17: Find the nearest multiple of 12 strictly below -17, which is -24 (-2 x 12)
+1. Find the largest multiple of 12 strictly less than -17:
 
-2. Count up to -17: -24 + 7 = -17
+$-2 \times 12 = -24$
+
+2. Determine the positive remainder r needed to reach 17 from -24
+
+$-17 = (-2 \times 12) + 7$
+
+3. Since 7 lies within the allowed mod 12
+
+$-17 \equiv 7$ (mod 12)
 
 ---
 
