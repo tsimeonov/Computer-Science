@@ -130,7 +130,12 @@ Solution:
 
 Solution:
 
-11
+$23 \equiv \mathbf{11} \pmod{12}$
+
+1. Divide 23 by 12: 12 goes into 23 once
+2. Find the remainder: 23 - 12 = 11 (so 23 = (1x12)+11)
+
+The answer is 11
 
 ---
 
