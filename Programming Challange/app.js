@@ -13,4 +13,5 @@ a is congrunet to be modulo k
 It means that the integers a and b are equivalent in modulo system k, because they land on the exact same spot after wrapping around k
 It means that the integers a and b are equivalent in modul system k, bacause they land on the exact same spot aftre wrapping around k
 It means that the integers a and b areequivalent in modulo system k beacuse they land on the exact same location after wrapping around k
+It means that the integers a and b are congruent in modulo system k beacuse they land on the exact same location after wrapping around k
 */
