@@ -189,7 +189,7 @@ Because $10$ falls inside the allowed $\bmod 12$ residue set $\{0, 1, \dots, 11\
 
 Solution:
 
-The answer is 10
+The answer is 3
 
 $39 \equiv \mathbf{3} \pmod{12}$
 
