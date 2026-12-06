@@ -208,4 +208,9 @@ $-39 \equiv \mathbf{9} \pmod{12}$
 
 Solution
 
+$25 \equiv \mathbf{1} \pmod{12}$
+
+1. Divide $25$ by $12$: $12$ goes into $25$ two times ($2 \times 12 = 24$).
+2. Find the remainder: $25 - 24 = \mathbf{1}$, so $25 = (2 \times 12) + 1$.
+
 ---
