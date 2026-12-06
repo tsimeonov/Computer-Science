@@ -9,9 +9,9 @@
 
 Solution:
 
----
-
 A clock
+
+---
 
 ##### 2. In modular arithmetic, what does the term "mod" refer to?
 
@@ -22,9 +22,9 @@ A clock
 
 Solution:
 
----
-
 The base number of the system
+
+---
 
 ##### 3. What is the equivalent of 34 mod 12?
 
@@ -35,9 +35,9 @@ The base number of the system
 
 Solution:
 
----
-
 10
+
+---
 
 ##### 4. Which of the following is true about modular arithmeti with a base of 12?
 
@@ -48,9 +48,9 @@ Solution:
 
 Solution:
 
----
-
 It includes numbers from 0 to 11
+
+---
 
 ##### 5. What is the equivalent of -17 mod 12?
 
@@ -73,6 +73,11 @@ Solution:
 - 15
 
 Solution:
+
+The correct answer is 3
+
+- Adding the modulus: 39 is simply 27 + 12. Adding a full cycle of 12 lands you right back on the same spot, so $39\equiv27\equiv3$ (mod 12)
+- Remainder check: Dividing 39 by 12 gives $39 = (3\times 12)+3$
 
 ---
 
@@ -124,6 +129,8 @@ Solution:
 
 Solution:
 
+In modular arithemetic, numbers wrap around after reaching the base value
+
 ---
 
 ##### 11. Find the equivalent of 23 mod 12
@@ -162,6 +169,13 @@ $-17 \equiv 7$ (mod 12)
 ##### 13. What is the equivalent of 58 mod 12?
 
 Solution:
+
+$$58 \equiv \mathbf{10} \pmod{12}$$
+
+1. Divide $58$ by $12$: $12$ goes into $58$ four times ($4 \times 12 = 48$).
+2. Find the remainder: $58 - 48 = \mathbf{10}$, so $58 = (4 \times 12) + 10$.
+
+Because $10$ falls inside the allowed $\bmod 12$ residue set $\{0, 1, \dots, 11\}$, the equivalent value is $10$.
 
 ---
 
