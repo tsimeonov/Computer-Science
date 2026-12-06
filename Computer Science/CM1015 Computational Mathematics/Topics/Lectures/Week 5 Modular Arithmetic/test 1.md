@@ -137,6 +137,8 @@ In modular arithemetic, numbers wrap around after reaching the base value
 
 Solution:
 
+The answer is 11
+
 $23 \equiv \mathbf{11} \pmod{12}$
 
 1. Divide 23 by 12: 12 goes into 23 once
@@ -149,6 +151,8 @@ The answer is 11
 ##### 12. Calculate the equivalent of -17 mod 12.
 
 Solution:
+
+The answer is 12
 
 $-17 \equiv 7$ (mod 12)
 
@@ -170,6 +174,8 @@ $-17 \equiv 7$ (mod 12)
 
 Solution:
 
+The answer is 10
+
 $58 \equiv \mathbf{10} \pmod{12}$
 
 1. Divide $58$ by $12$: $12$ goes into $58$ four times ($4 \times 12 = 48$).
@@ -182,6 +188,8 @@ Because $10$ falls inside the allowed $\bmod 12$ residue set $\{0, 1, \dots, 11\
 ##### 14. Find the equivalent of 39 mod 12?
 
 Solution:
+
+The answer is 10
 
 $39 \equiv \mathbf{3} \pmod{12}$
 
@@ -196,6 +204,8 @@ Since $3$ falls inside the allowed $\bmod 12$ residue set $\{0, 1, \dots, 11\}$,
 
 Solution:
 
+The answer is 9
+
 $-39 \equiv \mathbf{9} \pmod{12}$
 
 1. Step down below $-39$: Find the nearest multiple of $12$ strictly below $-39$, which is $-48$ ($-4 \times 12$).
@@ -207,6 +217,8 @@ $-39 \equiv \mathbf{9} \pmod{12}$
 ##### 16. What 25 is equivalent to mod 12
 
 Solution
+
+The answer is 1
 
 $25 \equiv \mathbf{1} \pmod{12}$
 
