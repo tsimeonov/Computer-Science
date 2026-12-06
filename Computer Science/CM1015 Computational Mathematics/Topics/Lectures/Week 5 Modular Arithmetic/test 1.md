@@ -170,7 +170,7 @@ $-17 \equiv 7$ (mod 12)
 
 Solution:
 
-$$58 \equiv \mathbf{10} \pmod{12}$$
+$58 \equiv \mathbf{10} \pmod{12}$
 
 1. Divide $58$ by $12$: $12$ goes into $58$ four times ($4 \times 12 = 48$).
 2. Find the remainder: $58 - 48 = \mathbf{10}$, so $58 = (4 \times 12) + 10$.
@@ -183,11 +183,24 @@ Because $10$ falls inside the allowed $\bmod 12$ residue set $\{0, 1, \dots, 11\
 
 Solution:
 
+$39 \equiv \mathbf{3} \pmod{12}$
+
+1. Divide $39$ by $12$: $12$ goes into $39$ three times ($3 \times 12 = 36$).
+2. Find the remainder: $39 - 36 = \mathbf{3}$, so $39 = (3 \times 12) + 3$.
+
+Since $3$ falls inside the allowed $\bmod 12$ residue set $\{0, 1, \dots, 11\}$, the equivalent value is $3$.
+
 ---
 
 ##### 15. Calculate the equivalent of -39 mod 12.
 
 Solution:
+
+$-39 \equiv \mathbf{9} \pmod{12}$
+
+1. Step down below $-39$: Find the nearest multiple of $12$ strictly below $-39$, which is $-48$ ($-4 \times 12$).
+
+2. Count up to $-39$: $-48 + \mathbf{9} = -39$, so $-39 = (-4 \times 12) + 9$.
 
 ---
 
