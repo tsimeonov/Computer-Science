@@ -136,10 +136,4 @@ $\sum_{k=m}^{n} a_k = a_m + a_{m+1} + \dots + a_n$
 
 A compact shorthand for writting a series using uppercase greek letter sigma
 
-$\sum_{k_m}^{n} a_k = a_m + a_{m+1}$
-
-$\sum_{k=m}^n a_k = a_m + a_{m+1}$
-
-$\sum_{k=m}^n a_k= a_m+a_{m+1}$
-
-$\sum_{k=m}^n a_k= a_m+a_{m+1}$
+$\sum_{k=m}^n a_k=a_m+a_{m+1}$
