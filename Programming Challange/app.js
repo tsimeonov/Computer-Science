@@ -9,12 +9,12 @@ function capitalize(string, indices) {
 
 		// 3. Check if the index actually exists inside the stirng
 		if (index >= 0 && index < letters.length) {
-			// 4. Capitalize the letter at that possiition
+			// 4. Capitalize the letter at that possition
 			letters[index] = letters[index].toUpperCase();
 		}
 	}
 
-	// 5. Glue the array od letters back into a single string
+	// 5. Glue the array of letters back into a single string
 	return letters.join('');
 }
 
