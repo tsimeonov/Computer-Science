@@ -23,9 +23,6 @@ console.log(capitalize('abcdef', [1, 2, 5, 100])); // 'aBCdeF'
 console.log(capitalize('codewars', [1, 3, 5, 50])); // 'cOdEwArs'
 
 /*
-Arithmetic progression
-When subtract consecutive terms a2-a1, and the  difference is consistent
 
-Geometric progression
-When dividing two consecutive terms a2/a1, anf the common ration is consisiten
+
 */
