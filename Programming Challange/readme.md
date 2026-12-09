@@ -124,3 +124,5 @@ console.log(replace('ABCDE'));
 </details>
 
 ---
+
+$\sum_{k=m}^{n} a_k = a_m + a_{m+1} + \dots + a_n$
