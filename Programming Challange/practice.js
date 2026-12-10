@@ -1,4 +1,6 @@
-function capitalize(string, indices) {}
+function capitalize(string, indices) {
+	// 1. Split the string into an array of single letters
+}
 
 console.log(capitalize('abcdef', [1, 2, 5])); //'aBCdeF'
 console.log(capitalize('abcdef', [1, 2, 5, 100])); // 'aBCdeF'
