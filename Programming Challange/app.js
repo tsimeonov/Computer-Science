@@ -24,6 +24,10 @@ console.log(capitalize('codewars', [1, 3, 5, 50])); // 'cOdEwArs'
 
 /*
 
+k=1, (2*1+1)=3
+k=2, (2*2+1)=4
+k=3, (2*3+1)=7
+k=4, (2*4+1)=9
 
 
 
