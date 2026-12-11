@@ -23,6 +23,14 @@ console.log(capitalize('abcdef', [1, 2, 5, 100])); // 'aBCdeF'
 console.log(capitalize('codewars', [1, 3, 5, 50])); // 'cOdEwArs'
 
 /*
+Repeatedly add 12
+-17 mod 12
+
+-17+12=-5
+-5+12=7
+
+you stop adding 12 as soon as the result lands inside the allowed set for mod 12 {0,1,2....11}
+
 
 
 
