@@ -1,9 +1,20 @@
 function capitalize(string, indices) {
 	// 1. Split the string into an array of single letters
+	let letters = string.split('');
+
 	// 2. Loop through every number in the indices array
-	// 3. Chek if the index actually existst indide the string
-	// 4. Capitalize the letter at that possition
+	for (let i = 0; i < indices.length; i++) {
+		let index = indices[i];
+
+		// 3. Chek if the index actually existst indide the string
+		if (index > -0 && index < letters.length) {
+			// 4. Capitalize the letter at that possition
+			letters[index] = letters[index].toUpperCase();
+		}
+	}
 	// 5. FGlue the letter at that possition
+
+	return letters.join('');
 }
 
 // variables
