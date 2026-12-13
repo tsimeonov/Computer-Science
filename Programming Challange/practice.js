@@ -1,4 +1,8 @@
-function capitalize(string, indices) {}
+function capitalize(string, indices) {
+	// 1. Split the string into an array of singleletters
+	// 2. Loop through every number in the indices array
+	// 3. Check if the index actually exists inside the string
+}
 
 // variables
 // letters, index
