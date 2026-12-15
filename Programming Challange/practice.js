@@ -11,4 +11,7 @@ console.log(capitalize('codewars', [1, 3, 5, 50])); // 'cOdEwArs'
 
 
 
+
+
+
 */
