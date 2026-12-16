@@ -8,17 +8,15 @@ console.log(capitalize('abcdef', [1, 2, 5, 100])); // 'aBCdeF'
 console.log(capitalize('codewars', [1, 3, 5, 50])); // 'cOdEwArs'
 
 /*
-dequeue!
-returns the elements at the head, and removes it from the queue
+what is the difference between head and dequeue!
+head only peaks at and returns the front eleemnt without modifying it, 
+dequeue! both returns and removes the front element
 
-dequeue!
-returns the elements at the head, and removes them form the queue
+head only peaks at and returns the front element of the queue
+dequeue! both returns and removes the front element from the queue
 
-dequeue!
-Returns the elements at the head (front), and removes them from the queue
-
-dequeue!
-returs the elements form the head (front) and removes them from the queue
+head only returns the front element of the queue
+dequeue! both removes and returns the front element of the queue
 
 
 
