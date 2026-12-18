@@ -1,19 +1,9 @@
 function capitalize(string, indices) {
 	// 1. Split the string into an array of single letters
-	let letters = string.split('');
-
-	// 2. Loop through every number in the indices array
-	for (let i = 0; i < indices.length; i++) {
-		let index = indices[i];
-
-		// 3. Check if the index actually exists inside the string
-		if (index >= 0 && index < letters.length) {
-			// 4. Capitalize the lettter at that position
-			letters[index] = letters[index].toUpperCase();
-		}
-	}
+	// 2. Loopt through every number in the indixes array
+	// 3. Check if the index actually exists inside the string
+	// 4. Capitalize the letter at that position
 	// 5. Glue the array of letters back into a single string
-	return letters.join('');
 }
 
 // variables
