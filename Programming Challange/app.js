@@ -23,7 +23,14 @@ console.log(capitalize('abcdef', [1, 2, 5, 100])); // 'aBCdeF'
 console.log(capitalize('codewars', [1, 3, 5, 50])); // 'cOdEwArs'
 
 /*
+What does the enqueue![o] operation do in a queue
 
+Adds a new element with value o to the back of the queue
+Adds a new element with the the value o to the back of the queue
+
+Adds a new element with the value o to the back of the queue
+Adds a new element with the value o to the back of the queue
+Adds a new element with the value o to the back of the queue
 
 
 
