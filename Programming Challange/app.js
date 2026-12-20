@@ -23,21 +23,14 @@ console.log(capitalize('abcdef', [1, 2, 5, 100])); // 'aBCdeF'
 console.log(capitalize('codewars', [1, 3, 5, 50])); // 'cOdEwArs'
 
 /*
-head and dequeue!
+top 
+pop!
 
-head - returns the front element withoit modifying the queue
-dequeue! - both returns and removes the front element
+top
+pop!
 
-head - returns the front elemement without modifying the queue
-dequeue! - both returns and removes the front element
-
-head - returns the front element without modifying the queue
-dequeue! - both returns and removes the front element
-
-
-
-
-
+top
+pop!
 
 
 
