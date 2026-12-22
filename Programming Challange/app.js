@@ -23,18 +23,19 @@ console.log(capitalize('abcdef', [1, 2, 5, 100])); // 'aBCdeF'
 console.log(capitalize('codewars', [1, 3, 5, 50])); // 'cOdEwArs'
 
 /*
-
-Stack follows LIFO first first out
-
-- new Stack s -> [] (empty stack)
-- Push[2,s] -> [2]
-- Push[4,s] -> [2,4]
-- Pop[s] -> removing 4 -> [2]
-- Pop[s] -> removing 2 -> [] empty stack
-- x <- Top[s] -> x is assigned nothing / null (since the stack is empty)
-- x <- Empty[s] - overwrites x with True, because x is empty
-
-
+- new Stack[s] = []
+- Push[2,s] = [2]
+- for 3 ≤ i < 10 do	
+	- Pop[s]
+	- Push[i,s]
+		- for i = 3; Pop[s] = []; Push[3,s] = 3
+		- for i = 4; Pop[s] = []; Push[4,s] = 4
+		- for i = 5; Pop[s] = []; Push[5,s] = 5
+		- for i = 6; Pop[s] = []; Push[6,s] = 6
+		- for i = 7; Pop[s] = []; Push[7,s] = 7
+		- for i = 8; Pop[s] = []; Push[8,s] = 8
+		- for i = 9; Pop[s] = []; Push[9,s] = 9
+- x <- Top[s]; Assign the top element of the stack, which is 9
 
 
 
