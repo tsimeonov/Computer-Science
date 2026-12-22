@@ -23,19 +23,18 @@ console.log(capitalize('abcdef', [1, 2, 5, 100])); // 'aBCdeF'
 console.log(capitalize('codewars', [1, 3, 5, 50])); // 'cOdEwArs'
 
 /*
-head vs dequeue!
 
-head only peaks at and returns the front element without modifying the queue
-dequeue! bothe returns and removes the front element
+Stack follows LIFO first first out
 
-head only peaks at and returns without modifying the queue
-dequeue! both returns and removes the element from the queue
+- new Stack s -> [] (empty stack)
+- Push[2,s] -> [2]
+- Push[4,s] -> [2,4]
+- Pop[s] -> removing 4 -> [2]
+- Pop[s] -> removing 2 -> [] empty stack
+- x <- Top[s] -> x is assigned nothing / null (since the stack is empty)
+- x <- Empty[s] - overwrites x with True, because x is empty
 
-head only reurns the front element from the queue
-dequeue! both returns and removes the front element from the queue
 
-head returns the front element from the queue
-dequeue! both removes and returns the element
 
 
 
