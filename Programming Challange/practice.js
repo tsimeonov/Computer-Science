@@ -3,6 +3,7 @@ function capitalize(string, indices) {
 	// 2. Loop through every number in the indices array
 	// 3. Check if the index actually exists inside the string
 	// 4. Capitalize the letter at that possition
+	// 5. Glue the array back together
 }
 
 // variables
