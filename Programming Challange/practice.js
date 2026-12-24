@@ -1,4 +1,6 @@
-function capitalize(string, indices) {}
+function capitalize(string, indices) {
+	// 1. Split the string into an array of single letters
+}
 
 // variables
 // letters, index
