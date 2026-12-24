@@ -1,5 +1,6 @@
 function capitalize(string, indices) {
 	// 1. Split the string into an array of single letters
+	// 2. Loop through every number in the indices array
 }
 
 // variables
