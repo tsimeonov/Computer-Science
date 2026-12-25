@@ -1,27 +1,15 @@
 /*
-Which of the following captures the idea of an abstract data strucutre
 
-- An abstract mathematical model of a collection of data elements including the allowed operation on this collection
+1. CREATE A VARIALE CALLED V AND GIVE IT THE VALUE 3
 
-What is the difference between a queue and a vector
+2. CREATE A VARIABLE W ANS ASSIG NIT THE VALUE V + 4 AND THEN PERFORM THE OPERATION ENQUEUE![W]
 
-A queue has at most two accessible elements, but all elements in a vector can be accessed
+3. PERFORM THE OPERATION ENQUEUE![V]
 
-Which of the following are operations on a vector
-- store![o,k]
-- remove[k]
-- lenght
+4. ENQUEUE THE NUMBER RESULTING FROM W + V TO THE QUEUE (ENQUEUE![W+V])
 
-- store![o,k]
-- remove[k]
-- length
+5. APPLY THE DEQUEUE! OPERATION
 
-- store![o,k]
-- remove[k]
-- lenght
 
-- store![o,k]
-- remove[k]
-- lenght
 
 */
