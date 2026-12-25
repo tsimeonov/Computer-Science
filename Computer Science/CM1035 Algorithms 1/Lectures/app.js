@@ -1,20 +1,28 @@
 /*
 
-w(4) // vector with the lenght of 4 
-w[1] -> 2 // Sets the first element to 2 
+New queue q 
+
+q = [2]
+
+for 1 <= i <= 4 do
+
+Iteration 1: i = 1
+- ENQUEUE[1 * HEAD[q]] = 1 * 2 = 2 // QUEUE[2,2]
+- DEQUEUE[q] => removes the front 2 // [2]
+
+Iteration 2: i = 2
+- ENQUEUE[2 * HEAD[q]] = 2 * 2 = 4 // QUEUE[2,4]
+- DEQUEUE[q] => removes the front 2 // [4]
+
+Iteration 3: i = 3
+- ENQUEUE[3 * HEAD[q]] = 3 * 4 = 12 // QUEUE[4,12]
+- DEQUEUE[q] => removes the front 2 // [12]
+
+Iteration 4: i = 4
+- ENQUEUE[4 * HEAD[q]] = 4 * 12 = 48 // QUEUE[12,48]
+- DEQUEUE[q] => removes the front 12 // [48]
 
 
-1 < i <= 4 
-
-i = 2, 3, 4 
-
-Iteration 1: i = 2; w[2] <- 2 + w[1] = 2 + 2 = 4
-Iteration 2: i = 3; w[3] <- 3 + w[2] = 3 + 4 = 7
-Iteration 3: i = 4; w[4] <- 4 + w[3] = 4 + 7 = 11
-
-[2,4,7,11]
-
-w[4] = 11
 
 
 */
