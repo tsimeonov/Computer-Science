@@ -1,27 +1,24 @@
 /*
-queue q 
 
-[2]
+s = [2]
 
 for 1 <= i <= 4 do 
 
-- Iteration 1: i = 1:
- - ENQUEUE[i * HEAD[q]] => 1 * 2 = 2
- - DEQUEUE[q] = [2,2] = 2 
+- Iteration 1: i = 1: PUSH[2 + i, s]; PUSH[3, s]; s = [2,3] 
+- Iteration 2: i = 2: PUSH[2 + 2, s]; PUSH[4, s]; s = [2,3,4] 
+- Iteration 3: i = 3: PUSH[2 + 3, s]; PUSH[5, s]; s = [2,3,4,5] 
+- Iteration 4: i = 4: PUSH[2 + 4, s]; PUSH[6, s]; s = [2,3,4,5,6] 
 
-- Iteration 2: i = 2:
- - ENQUEUE[i * HEAD[q]] => 2 * 2 = 4
- - DEQUEUE[q] = [2,4] = [4]
+x <- 1
 
- - Iteration 3: i = 3:
- - ENQUEUE[i * HEAD[q]] => 3 * 4 = 12
- - DEQUEUE[q] = [4,12] = 12
- 
- - Iteration 4: i = 4:
- - ENQUEUE[i * HEAD[q]] => 4 * 12 = 48
- - DEQUEUE[q] = [12, 48] = 48
+- First run: x + TOP[s] ; x = 1 + 6 = 7; [2,3,4,5]
+- Second run: x + TOP[s] ; x = 7 + 5 = 12; [2,3,4]
+- Third run: x + TOP[s] ; x = 12 + 4 = 16; [2,3]
+- Forth run: x + TOP[s] ; x = 16 + 3 = 19; [2]
+- Fifth run: x + TOP[s] ; x = 19 + 2 = 21; []
 
- x = 48
+x = 21
+
 
 
 */
